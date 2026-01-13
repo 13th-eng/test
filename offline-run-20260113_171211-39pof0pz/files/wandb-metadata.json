@@ -1,0 +1,99 @@
+{
+    "os": "Linux-4.18.0-147.5.1.6.h841.eulerosv2r9.x86_64-x86_64-with-glibc2.35",
+    "python": "3.9.25",
+    "heartbeatAt": "2026-01-13T09:12:11.831118",
+    "startedAt": "2026-01-13T09:12:11.732873",
+    "docker": null,
+    "cuda": null,
+    "args": [
+        "--model",
+        "icarl",
+        "--load_best_args",
+        "--dataset",
+        "seq-cifar10",
+        "--buffer_size",
+        "200",
+        "--seed",
+        "1993",
+        "--savecheck",
+        "1",
+        "--ckpt_name",
+        "icarl_r1_s1993"
+    ],
+    "state": "running",
+    "program": "/home/ma-user/ViewBatchModel/utils/main.py",
+    "codePath": "utils/main.py",
+    "git": {
+        "remote": "https://github.com/hankyul2/ViewBatchModel.git",
+        "commit": "ed83f71cda17fe3b1d81b247886517ba6e44a841"
+    },
+    "email": null,
+    "root": "/home/ma-user/ViewBatchModel",
+    "host": "notebook-936bea3e-40a3-4d7d-a8af-e0d8b40fb466",
+    "username": "ma-user",
+    "executable": "/home/ma-user/anaconda3/envs/pytorch_1.12/bin/python",
+    "cpu_count": 4,
+    "cpu_count_logical": 8,
+    "cpu_freq": {
+        "current": 2599.9959999999996,
+        "min": 0.0,
+        "max": 0.0
+    },
+    "cpu_freq_per_core": [
+        {
+            "current": 2599.996,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2599.996,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2599.996,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2599.996,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2599.996,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2599.996,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2599.996,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2599.996,
+            "min": 0.0,
+            "max": 0.0
+        }
+    ],
+    "disk": {
+        "total": 50.0,
+        "used": 6.5621337890625
+    },
+    "gpu": "Tesla P100-PCIE-16GB",
+    "gpu_count": 1,
+    "gpu_devices": [
+        {
+            "name": "Tesla P100-PCIE-16GB",
+            "memory_total": 17071734784
+        }
+    ],
+    "memory": {
+        "total": 62.39372634887695
+    }
+}

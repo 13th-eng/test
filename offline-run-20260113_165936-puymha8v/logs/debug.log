@@ -1,0 +1,23 @@
+2026-01-13 16:59:36,721 INFO    MainThread:5483 [wandb_setup.py:_flush():80] Current SDK version is 0.23.1
+2026-01-13 16:59:36,721 INFO    MainThread:5483 [wandb_setup.py:_flush():80] Configure stats pid to 5483
+2026-01-13 16:59:36,721 INFO    MainThread:5483 [wandb_setup.py:_flush():80] Loading settings from /home/ma-user/.config/wandb/settings
+2026-01-13 16:59:36,721 INFO    MainThread:5483 [wandb_setup.py:_flush():80] Loading settings from /home/ma-user/ViewBatchModel/wandb/settings
+2026-01-13 16:59:36,721 INFO    MainThread:5483 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2026-01-13 16:59:36,721 INFO    MainThread:5483 [wandb_init.py:setup_run_log_directory():714] Logging user logs to /home/ma-user/ViewBatchModel/wandb/offline-run-20260113_165936-puymha8v/logs/debug.log
+2026-01-13 16:59:36,721 INFO    MainThread:5483 [wandb_init.py:setup_run_log_directory():715] Logging internal logs to /home/ma-user/ViewBatchModel/wandb/offline-run-20260113_165936-puymha8v/logs/debug-internal.log
+2026-01-13 16:59:36,721 INFO    MainThread:5483 [wandb_init.py:init():841] calling init triggers
+2026-01-13 16:59:36,722 INFO    MainThread:5483 [wandb_init.py:init():846] wandb.init called with sweep_config: {}
+config: {'softmax_temp': 2.0, 'buffer_size': 200, 'minibatch_size': 32, 'aug_repeat': 1, 'prog_aug': 0, 'distill_type': 2, 'flag': None, 'no_buffer': False, 'only_buffer': False, 'prog_alpha': 1.0, 'reset_bn': False, 'freq_filter': None, 'imb_ratio': 1.0, 'aug_type': None, 'seed': 1993, 'permute_classes': 0, 'base_path': './data/', 'notes': None, 'eval_epochs': None, 'non_verbose': 1, 'disable_log': 0, 'num_workers': 2, 'enable_other_metrics': 0, 'debug_mode': 0, 'inference_only': 0, 'code_optimization': 0, 'distributed': 'no', 'savecheck': 1, 'loadcheck': None, 'ckpt_name': 'icarl_r1_s1993_icarl_seq-cifar10_200_50_20260113-165932', 'start_from': None, 'stop_after': None, 'wandb_name': None, 'wandb_entity': 'results', 'wandb_project': 'view_batch_model', 'log_stdout': False, 'log_stderr': False, 'dataset': 'seq-cifar10', 'model': 'icarl', 'lr': 0.1, 'batch_size': 32, 'label_perc': 1, 'joint': 0, 'validation': None, 'validation_mode': 'current', 'fitting_mode': 'epochs', 'early_stopping_patience': 5, 'early_stopping_metric': 'loss', 'early_stopping_freq': 1, 'early_stopping_epsilon': 1e-06, 'n_epochs': 50, 'n_iters': None, 'optimizer': 'sgd', 'optim_wd': 1e-05, 'optim_mom': 0.0, 'optim_nesterov': 0, 'lr_scheduler': None, 'lr_milestones': [], 'sched_multistep_lr_gamma': 0.1, 'ckpt_name_replace': 'icarl_r1_s1993_icarl_seq-cifar10_{}_200__50_20260113-165932', 'device': device(type='cpu'), 'conf_jobnum': 'a453d7f3-5c8d-4ef6-9917-7ca30455f8cc', 'conf_timestamp': '2026-01-13 16:59:32.505155', 'conf_host': 'notebook-936bea3e-40a3-4d7d-a8af-e0d8b40fb466', 'nowand': 0, '_wandb': {}}
+2026-01-13 16:59:36,722 INFO    MainThread:5483 [wandb_init.py:init():889] starting backend
+2026-01-13 16:59:36,976 INFO    MainThread:5483 [wandb_init.py:init():892] sending inform_init request
+2026-01-13 16:59:36,993 INFO    MainThread:5483 [wandb_init.py:init():900] backend started and connected
+2026-01-13 16:59:36,996 INFO    MainThread:5483 [wandb_init.py:init():970] updated telemetry
+2026-01-13 16:59:37,010 INFO    MainThread:5483 [wandb_init.py:init():994] communicating run to backend with 90.0 second timeout
+2026-01-13 16:59:37,117 INFO    MainThread:5483 [wandb_init.py:init():1041] starting run threads in backend
+2026-01-13 16:59:37,374 INFO    MainThread:5483 [wandb_run.py:_console_start():2521] atexit reg
+2026-01-13 16:59:37,374 INFO    MainThread:5483 [wandb_run.py:_redirect():2369] redirect: wrap_raw
+2026-01-13 16:59:37,374 INFO    MainThread:5483 [wandb_run.py:_redirect():2438] Wrapping output streams.
+2026-01-13 16:59:37,374 INFO    MainThread:5483 [wandb_run.py:_redirect():2461] Redirects installed.
+2026-01-13 16:59:37,377 INFO    MainThread:5483 [wandb_init.py:init():1081] run started, returning control to user process
+2026-01-13 16:59:37,385 INFO    wandb-AsyncioManager-main:5483 [service_client.py:_forward_responses():80] Reached EOF.
+2026-01-13 16:59:37,386 INFO    wandb-AsyncioManager-main:5483 [mailbox.py:close():137] Closing mailbox, abandoning 0 handles.

@@ -1,0 +1,24 @@
+2026-01-13 17:24:16,161 INFO    MainThread:26977 [wandb_setup.py:_flush():76] Configure stats pid to 26977
+2026-01-13 17:24:16,162 INFO    MainThread:26977 [wandb_setup.py:_flush():76] Loading settings from /home/ma-user/.config/wandb/settings
+2026-01-13 17:24:16,162 INFO    MainThread:26977 [wandb_setup.py:_flush():76] Loading settings from /home/ma-user/ViewBatchModel/wandb/settings
+2026-01-13 17:24:16,162 INFO    MainThread:26977 [wandb_setup.py:_flush():76] Loading settings from environment variables: {}
+2026-01-13 17:24:16,162 INFO    MainThread:26977 [wandb_setup.py:_flush():76] Applying setup settings: {'_disable_service': False}
+2026-01-13 17:24:16,162 INFO    MainThread:26977 [wandb_setup.py:_flush():76] Inferring run settings from compute environment: {'program_relpath': 'utils/main.py', 'program': '/home/ma-user/ViewBatchModel/utils/main.py'}
+2026-01-13 17:24:16,162 INFO    MainThread:26977 [wandb_setup.py:_flush():76] Applying login settings: {'mode': 'offline'}
+2026-01-13 17:24:16,162 INFO    MainThread:26977 [wandb_init.py:_log_setup():507] Logging user logs to /home/ma-user/ViewBatchModel/wandb/offline-run-20260113_172416-tr3byr4d/logs/debug.log
+2026-01-13 17:24:16,162 INFO    MainThread:26977 [wandb_init.py:_log_setup():508] Logging internal logs to /home/ma-user/ViewBatchModel/wandb/offline-run-20260113_172416-tr3byr4d/logs/debug-internal.log
+2026-01-13 17:24:16,162 INFO    MainThread:26977 [wandb_init.py:init():547] calling init triggers
+2026-01-13 17:24:16,162 INFO    MainThread:26977 [wandb_init.py:init():554] wandb.init called with sweep_config: {}
+config: {'softmax_temp': 2.0, 'buffer_size': 200, 'minibatch_size': 32, 'aug_repeat': 1, 'prog_aug': 0, 'distill_type': 2, 'flag': None, 'no_buffer': False, 'only_buffer': False, 'prog_alpha': 1.0, 'reset_bn': False, 'freq_filter': None, 'imb_ratio': 1.0, 'aug_type': None, 'seed': 1993, 'permute_classes': 0, 'base_path': './data/', 'notes': None, 'eval_epochs': None, 'non_verbose': 1, 'disable_log': 0, 'num_workers': 2, 'enable_other_metrics': 0, 'debug_mode': 0, 'inference_only': 0, 'code_optimization': 0, 'distributed': 'no', 'savecheck': 1, 'loadcheck': None, 'ckpt_name': 'icarl_r1_s1993_icarl_seq-cifar10_200_50_20260113-172411', 'start_from': None, 'stop_after': None, 'wandb_name': None, 'wandb_entity': 'results', 'wandb_project': 'view_batch_model', 'log_stdout': False, 'log_stderr': False, 'dataset': 'seq-cifar10', 'model': 'icarl', 'lr': 0.1, 'batch_size': 32, 'label_perc': 1, 'joint': 0, 'validation': None, 'validation_mode': 'current', 'fitting_mode': 'epochs', 'early_stopping_patience': 5, 'early_stopping_metric': 'loss', 'early_stopping_freq': 1, 'early_stopping_epsilon': 1e-06, 'n_epochs': 50, 'n_iters': None, 'optimizer': 'sgd', 'optim_wd': 1e-05, 'optim_mom': 0.0, 'optim_nesterov': 0, 'lr_scheduler': None, 'lr_milestones': [], 'sched_multistep_lr_gamma': 0.1, 'ckpt_name_replace': 'icarl_r1_s1993_icarl_seq-cifar10_{}_200__50_20260113-172411', 'device': device(type='cuda', index=0), 'conf_jobnum': '58668a70-3e14-494e-bd3e-c65925197fdc', 'conf_timestamp': '2026-01-13 17:24:13.158861', 'conf_host': 'notebook-936bea3e-40a3-4d7d-a8af-e0d8b40fb466', 'nowand': 0}
+2026-01-13 17:24:16,163 INFO    MainThread:26977 [wandb_init.py:init():595] starting backend
+2026-01-13 17:24:16,163 INFO    MainThread:26977 [wandb_init.py:init():599] setting up manager
+2026-01-13 17:24:16,165 INFO    MainThread:26977 [backend.py:_multiprocessing_setup():106] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2026-01-13 17:24:16,168 INFO    MainThread:26977 [wandb_init.py:init():605] backend started and connected
+2026-01-13 17:24:16,184 INFO    MainThread:26977 [wandb_init.py:init():695] updated telemetry
+2026-01-13 17:24:16,232 INFO    MainThread:26977 [wandb_init.py:init():782] starting run threads in backend
+2026-01-13 17:24:16,273 INFO    MainThread:26977 [wandb_run.py:_console_start():2157] atexit reg
+2026-01-13 17:24:16,274 INFO    MainThread:26977 [wandb_run.py:_redirect():2012] redirect: SettingsConsole.WRAP_RAW
+2026-01-13 17:24:16,274 INFO    MainThread:26977 [wandb_run.py:_redirect():2077] Wrapping output streams.
+2026-01-13 17:24:16,274 INFO    MainThread:26977 [wandb_run.py:_redirect():2102] Redirects installed.
+2026-01-13 17:24:16,275 INFO    MainThread:26977 [wandb_init.py:init():824] run started, returning control to user process
+2026-01-13 17:24:19,214 WARNING MsgRouterThr:26977 [router.py:message_loop():77] message_loop has been closed
